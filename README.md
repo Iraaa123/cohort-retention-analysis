@@ -1,7 +1,7 @@
 # cohort-retention-analysis
 Cohort analysis of user retention: promo vs organic users (SQL, DBeaver, Google Sheets)
-🎥 [Відеопрезентація проєкту (Loom)]([https://www.loom.com/share/e75c73aeaf9c46bd8aebee41b6f50651](https://www.loom.com/share/e75c73aeaf9c46bd8aebee41b6f50651))
-📊 [Google Sheet з когортними таблицями]([https://docs.google.com/spreadsheets/d/1kFQJOKqikA72rh2_Dd1kq8hWY54MSUfu08NljVWTAbA/edit?gid=1683277719#gid=1683277719](https://docs.google.com/spreadsheets/d/1kFQJOKqikA72rh2_Dd1kq8hWY54MSUfu08NljVWTAbA/edit)
+🎥 [Videopresentation (Loom)]([https://www.loom.com/share/e75c73aeaf9c46bd8aebee41b6f50651](https://www.loom.com/share/e75c73aeaf9c46bd8aebee41b6f50651))
+📊 [Google Sheet with cohort table]([https://docs.google.com/spreadsheets/d/1kFQJOKqikA72rh2_Dd1kq8hWY54MSUfu08NljVWTAbA/edit?gid=1683277719#gid=1683277719](https://docs.google.com/spreadsheets/d/1kFQJOKqikA72rh2_Dd1kq8hWY54MSUfu08NljVWTAbA/edit)
 Аналіз утримання користувачів за когортами: порівняння промо та органічних користувачів.
 
 ## Business Problem
